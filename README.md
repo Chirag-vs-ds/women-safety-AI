@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 🚨 AI-Based Women Safety Risk Prediction System
 
 ## 📌 Description
@@ -26,3 +27,7 @@ Sample Inputs
 High Risk: 26.8467, 80.9462
 Medium Risk: 15.3173, 75.7139
 Safe: 10.5667, 72.6417
+=======
+# women-safety-AI
+An AI-based system that predicts women safety risk levels using location and crime data, with real-time alerts and map visualization.
+>>>>>>> 3335cd3425cc76c347ed84fda9ffec196959ee2c
