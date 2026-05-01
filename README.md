@@ -18,6 +18,19 @@ This project predicts safety levels (Safe, Medium, High) based on location using
 - Folium
 - Geopy
 
+## 🚀 Live Features
+- AI-based risk prediction
+- GPS location detection
+- Interactive map with heatmap
+- WhatsApp SOS alert
+
+## Screenshots
+<img width="2879" height="1799" alt="Screenshot 2026-04-21 213942" src="https://github.com/user-attachments/assets/d2ad1494-5ee4-4210-97d0-c5ddf5953e9c" />
+<img width="2879" height="1798" alt="Screenshot 2026-04-21 213918" src="https://github.com/user-attachments/assets/3cd0553c-3278-46cf-a0cd-2fff9fbdace7" />
+<img width="2879" height="1799" alt="Screenshot 2026-04-21 213942" src="https://github.com/user-attachments/assets/98bd0043-f32c-42c8-8585-9881af48ae11" />
+
+
+
 ## ▶️ How to Run
 ```bash
 pip install -r requirements.txt
