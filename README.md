@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+
 # 🚨 AI-Based Women Safety Risk Prediction System
 
 ## 📌 Description
